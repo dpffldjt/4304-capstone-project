@@ -80,6 +80,12 @@ strong, em {
     padding: 8px 16px 16px 8px;
 }
 
+.lesson-card img {
+    width: 300px;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
 .lesson-card h2, .lesson-card h3 {
     width: fit-content;
     margin: 16px auto;
@@ -182,6 +188,7 @@ nav {
 
 .hyperlink {
     text-decoration: underline;
+    width: fit-content;
     margin: 8px auto;
 }
 
@@ -193,4 +200,20 @@ nav {
 .key li {
     width: fit-content;
     padding: 4px;
+}
+
+.resources-list {
+    margin: auto;
+}
+
+.resources-list a {
+    text-decoration: underline;
+}
+
+.resources-list ul {
+    padding: 16px;
+}
+
+.resources-list ul li p {
+    margin-left: 16px;
 }
