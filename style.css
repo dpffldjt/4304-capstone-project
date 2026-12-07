@@ -81,7 +81,7 @@ strong, em {
 }
 
 .lesson-card img {
-    width: 300px;
+    width: 100%;
     border-radius: 8px;
     margin: 0 auto;
 }
